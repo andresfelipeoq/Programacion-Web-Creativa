@@ -2,6 +2,8 @@
 
 # Programación Web Creativa
 
+https://andresfelipeoq.github.io/Programacion-Web-Creativa/
+
 **Sitio web interactivo con dos cursos: Programación Web Creativa I y Programación Web Creativa II.**
 
 Docente: Ingeniero de Software Andrés Felipe Osorio Quintero
@@ -75,28 +77,3 @@ Proyecto construido con **HTML5**, **CSS3** y **JavaScript** puro, sin librería
 - **Observadores y estilos dinámicos:** `IntersectionObserver` para revelar elementos al aparecer en pantalla y `style.setProperty` para variables CSS controladas con el mouse.
 - **Otros:** `setInterval`, `clearInterval`, `Math.random`, `Math.hypot`, `matchMedia` y una función `esc` que escapa caracteres especiales antes de insertar texto.
 
-## Estructura
-
-```text
-programacion-web-creativa/
-├── index.html     Estructura de la página
-├── styles.css     Estilos, variables, temas por curso y diseño responsive
-├── script.js      Datos de los cursos y comportamiento
-└── README.md      Documentación
-```
-
-## Editar el contenido
-
-El texto está en el objeto `C` de `script.js`. Cada tema tiene esta forma:
-
-```js
-L("Nombre del tema", "Qué es", "Por qué importa hacia el futuro")
-```
-
----
-
-<div align="center">
-
-*Cada línea de código es un trazo en el lienzo de la web.*
-
-</div>
