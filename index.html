@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programación Web Creativa</title>
+<meta name="description" content="Programación Web Creativa I y II: HTML, CSS, diseño responsivo, JavaScript, DOM, eventos, almacenamiento local y APIs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-c="1">
+<header class="hero">
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <p class="kicker">Docente: Ingeniero de Software Andrés Felipe Osorio Quintero</p>
+  <h1>Programación Web Creativa</h1>
+  <p class="lead">Construye sitios que se ven increíbles y funcionan en cualquier pantalla: HTML, CSS, diseño responsivo, JavaScript, DOM y APIs. Elige tu curso y explora cada unidad.</p>
+  <pre id="code" class="code" aria-hidden="true"></pre>
+  <div class="hero-tools">
+    <a id="yt" class="yt" href="https://youtube.com/playlist?list=PLF6_1TOK-8lw&si=us_2-1h_awmMbUf4" target="_blank" rel="noopener">Ver en YouTube</a>
+    <input id="buscar" type="search" placeholder="Buscar un tema (ej. flexbox, fetch, DOM)" aria-label="Buscar tema">
+    <button id="abrirTodo" class="ghost" type="button">Abrir todo</button>
+    <button id="cerrarTodo" class="ghost" type="button">Cerrar todo</button>
+  </div>
+</header>
+<section class="cursos" aria-label="Cursos">
+  <button class="curso" type="button" data-c="1" aria-pressed="true"><small>Curso 1</small>Programación Web Creativa I</button>
+  <button class="curso" type="button" data-c="2" aria-pressed="false"><small>Curso 2</small>Programación Web Creativa II</button>
+</section>
+<main class="layout">
+  <nav id="menu" class="menu" aria-label="Unidades"></nav>
+  <section id="contenido" class="contenido" aria-live="polite"></section>
+</main>
+<footer class="foot">Programación Web Creativa · Docente: Ingeniero de Software Andrés Felipe Osorio Quintero<br>
+<a href="https://youtube.com/playlist?list=PLF6_1TOK-8lw&si=us_2-1h_awmMbUf4" target="_blank" rel="noopener">Programación Web Creativa I en YouTube</a> · <a href="https://youtube.com/playlist?list=PLAjC919A1asY&si=HW4Q8hJZr79PXE2K" target="_blank" rel="noopener">Programación Web Creativa II en YouTube</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
