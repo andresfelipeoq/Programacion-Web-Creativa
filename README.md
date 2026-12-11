@@ -38,7 +38,7 @@ Página web dinámica y responsive con dos botones principales, uno por curso. P
 
 ## Tecnologías utilizadas
 
-Proyecto construido con **HTML5**, **CSS3** y **JavaScript** puro, sin librerías ni frameworks.
+Proyecto construido con **HTML5**, **CSS3** y **JavaScript** , sin librerías ni frameworks.
 
 ### HTML
 
